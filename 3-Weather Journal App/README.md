@@ -1,25 +1,42 @@
-# Weather-Journal App Project
+# Weather Journal | Web APIs & Asynchronous Applications
 
-Udacity Front-End Web Developer Nano-degree - Web APIs and Asynchronous Applications (Project-3): Weather-Journal App
+An Express and browser JavaScript course project that combines weather data with user-entered journal information and updates the page asynchronously.
 
-Project Rubric: [rubric](https://review.udacity.com/#!/rubrics/2655/view)
+## Stack
 
-## Install
+Node.js, Express, CORS, body-parser, HTML/CSS and the OpenWeather API.
 
-Run the command 'npm install' to install required dependencies (npm install express, npm install body-parser).
+## Run locally
 
-## Start
+Work inside this project directory:
 
-The project can be run by running the command "node server.js" in the root directory and then opening http://localhost:8000/ in browser.
+```bash
+npm install
+npm start
+```
 
-## Overview
+Open `http://localhost:8000`. The server serves the `website/` directory.
 
-This project requires you to create an asynchronous web app that uses Web API and user data to dynamically update the UI.
+## Configuration
 
-## Instructions
+The weather lookup is configured in `website/main.js` using `API_KEY` and the OpenWeather endpoint. Establish an appropriate development API credential without committing private values. Browser-delivered values are visible to visitors; a server-side integration is needed for any secret credential.
 
-This will require modifying the `server.js` file and the `website/app.js` file. You can see `index.html` for element references, and once you are finished with the project steps, you can use `style.css` to style your application to customized perfection.
+## Application flow
 
-## Extras
+- The browser collects the lookup and journal input.
+- Weather data is retrieved from the external API.
+- `POST /addWeatherData` sends a record to the Express application.
+- `GET /all` returns the current application data for UI updates.
 
-If you are interested in testing your code as you go, you can use `tests.js` as a template for writing and running some basic tests for your code.
+## Source map
+
+- `server.js` — Express setup, in-memory data and API routes.
+- `website/index.html` — interface.
+- `website/main.js` — requests and UI updates.
+- `website/style.css` — styles.
+
+## Current scope & credits
+
+Data is kept by the running process, not a configured persistent database. External API availability and credentials are prerequisites. The `test` script is a placeholder that exits with an error.
+
+Part of the [Udacity collection](../README.md). Existing package author metadata credits Manpreet Singh; retain course/starter attribution.
