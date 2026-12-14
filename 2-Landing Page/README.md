@@ -1,27 +1,27 @@
-# Landing Page Project
+# Landing Page | JavaScript & the DOM
 
-Udacity Front-End Web Developer Nano-degree - JavaScript & The DOM (Project-2): Landing page
+A Udacity course landing-page exercise combining HTML, CSS and browser-side JavaScript.
 
-Project Rubric: [rubric](https://review.udacity.com/#!/rubrics/2658/view)
+## Source map
 
-## description
+- `index.html` — landing-page markup.
+- `css/` — grid, flex and responsive styling.
+- `js/app.js` — DOM behavior and navigation logic.
 
-I created a Landing Page. I'm going to use html5, css3- grid-layout, flexbox, media-queries, JavaScript .
+## Run locally
 
-## Live-url- https://the-manpreet-singh.github.io/Landing-page/
+From this project directory:
 
-## Start
+```bash
+python -m http.server 8000
+```
 
-The project can be run by opening the index.html file in the browser.
+Open `http://localhost:8000/index.html`. No package installation or build command is defined in this directory.
 
-## Table of Contents
+## Learning focus
 
-- [Instructions](#instructions)
+DOM traversal, event handling, section-based navigation and CSS layout. Review `js/app.js` alongside the section markup when extending the page.
 
-## Instructions
+## Credits
 
-The starter project has some HTML and CSS styling to display a static version of the Landing Page project. You'll need to convert this project from a static project to an interactive one. This will require modifying the HTML and CSS files, but primarily the JavaScript file.
-
-To get started, open `js/app.js` and start building out the app's functionality
-
-For specific, detailed instructions, look at the project instructions in the Udacity Classroom.
+Part of the [Udacity project collection](../README.md). The previous README referenced a Manpreet Singh course implementation; retain existing starter and asset notices. That upstream demo is not a deployment claim for this repository.
